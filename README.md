@@ -1,4 +1,4 @@
-# Bitrix24 (bitrix24)
+# Bitrix24
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,70 +66,174 @@
 
 Bitrix24 is an all-in-one collaboration and business management suite that combines CRM, tasks and projects, contact center, telephony, documents, websites, and HR tooling in a single platform delivered as SaaS or self-hosted. The Bitrix24 REST API exposes more than a thousand methods across CRM, tasks, telephony, calendar, disk, and user management, callable via inbound webhooks or OAuth 2.0 marketplace applications. API endpoints live under each tenant at https://{installation}.bitrix24.com/rest/.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/bitrix24/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/bitrix24/refs/heads/main/apis.yml)
+**Areas:** CRM · Collaboration · Project Management · Task · Telephony · Contact Center · Document Management · Human Resources · Business Suite
 
-## Scope
+## Bitrix24 on APIs.io
 
-- **Type:** Index
+Everything profiled for Bitrix24 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bitrix24/](https://apis.io/providers/bitrix24/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (36)
 
-- CRM
-- Collaboration
-- Project Management
-- Tasks
-- Telephony
-- Contact Center
-- Document Management
-- HR
-- Business Suite
+- [Bitrix24 REST API](https://apis.io/apis/bitrix24/rest-api/) — Tenant-scoped REST API for managing CRM entities, deals, leads, tasks, calendars, telephony, disk files, users, and marketplace apps. Each request targets…
+- [Bitrix24 BIconnector API](https://apis.io/apis/bitrix24/bitrix24-biconnector-api/) — The BIconnector API from Bitrix24 — 19 operation(s) for biconnector.
+- [Bitrix24 Business Processes API](https://apis.io/apis/bitrix24/bitrix24-business-processes-api/) — The Business Processes API from Bitrix24 — 21 operation(s) for business processes.
+- [Bitrix24 Calendar API](https://apis.io/apis/bitrix24/bitrix24-calendar-api/) — The Calendar API from Bitrix24 — 21 operation(s) for calendar.
+- [Bitrix24 Chatbots API](https://apis.io/apis/bitrix24/bitrix24-chatbots-api/) — The Chatbots API from Bitrix24 — 66 operation(s) for chatbots.
+- [Bitrix24 Chats API](https://apis.io/apis/bitrix24/bitrix24-chats-api/) — The Chats API from Bitrix24 — 67 operation(s) for chats.
+- [Bitrix24 Company Structure API](https://apis.io/apis/bitrix24/bitrix24-company-structure-api/) — The Company Structure API from Bitrix24 — 5 operation(s) for company structure.
+- [Bitrix24 CoPilot / AI API](https://apis.io/apis/bitrix24/bitrix24-copilot-ai-api/) — The CoPilot / AI API from Bitrix24 — 3 operation(s) for copilot / ai.
+- [Bitrix24 CRM API](https://apis.io/apis/bitrix24/bitrix24-crm-api/) — The CRM API from Bitrix24 — 421 operation(s) for crm.
+- [Bitrix24 Data Storage API](https://apis.io/apis/bitrix24/bitrix24-data-storage-api/) — The Data Storage API from Bitrix24 — 17 operation(s) for data storage.
+- [Bitrix24 Deprecated Methods API](https://apis.io/apis/bitrix24/bitrix24-deprecated-methods-api/) — The Deprecated Methods API from Bitrix24 — 30 operation(s) for deprecated methods.
+- [Bitrix24 Document Generator API](https://apis.io/apis/bitrix24/bitrix24-document-generator-api/) — The Document Generator API from Bitrix24 — 29 operation(s) for document generator.
+- [Bitrix24 Drive API](https://apis.io/apis/bitrix24/bitrix24-drive-api/) — The Drive API from Bitrix24 — 37 operation(s) for drive.
+- [Bitrix24 Events API](https://apis.io/apis/bitrix24/bitrix24-events-api/) — The Events API from Bitrix24 — 8 operation(s) for events.
+- [Bitrix24 General Methods API](https://apis.io/apis/bitrix24/bitrix24-general-methods-api/) — The General Methods API from Bitrix24 — 15 operation(s) for general methods.
+- [Bitrix24 Mail Services API](https://apis.io/apis/bitrix24/bitrix24-mail-services-api/) — The Mail Services API from Bitrix24 — 6 operation(s) for mail services.
+- [Bitrix24 Message Providers API](https://apis.io/apis/bitrix24/bitrix24-message-providers-api/) — The Message Providers API from Bitrix24 — 5 operation(s) for message providers.
+- [Bitrix24 News Feed API](https://apis.io/apis/bitrix24/bitrix24-news-feed-api/) — The News Feed API from Bitrix24 — 9 operation(s) for news feed.
+- [Bitrix24 Online Booking API](https://apis.io/apis/bitrix24/bitrix24-online-booking-api/) — The Online Booking API from Bitrix24 — 38 operation(s) for online booking.
+- [Bitrix24 Open Lines API](https://apis.io/apis/bitrix24/bitrix24-open-lines-api/) — The Open Lines API from Bitrix24 — 50 operation(s) for open lines.
+- [Bitrix24 Payment Systems API](https://apis.io/apis/bitrix24/bitrix24-payment-systems-api/) — The Payment Systems API from Bitrix24 — 14 operation(s) for payment systems.
+- [Bitrix24 Polls API](https://apis.io/apis/bitrix24/bitrix24-polls-api/) — The Polls API from Bitrix24 — 10 operation(s) for polls.
+- [Bitrix24 REST v3 API](https://apis.io/apis/bitrix24/bitrix24-rest-v3-api/) — The REST v3 API from Bitrix24 — 25 operation(s) for rest v3.
+- [Bitrix24 Signature API](https://apis.io/apis/bitrix24/bitrix24-signature-api/) — The Signature API from Bitrix24 — 5 operation(s) for signature.
+- [Bitrix24 Sites API](https://apis.io/apis/bitrix24/bitrix24-sites-api/) — The Sites API from Bitrix24 — 99 operation(s) for sites.
+- [Bitrix24 Tasks API](https://apis.io/apis/bitrix24/bitrix24-tasks-api/) — The Tasks API from Bitrix24 — 114 operation(s) for tasks.
+- [Bitrix24 Telephony API](https://apis.io/apis/bitrix24/bitrix24-telephony-api/) — The Telephony API from Bitrix24 — 30 operation(s) for telephony.
+- [Bitrix24 Time Management API](https://apis.io/apis/bitrix24/bitrix24-time-management-api/) — The Time Management API from Bitrix24 — 15 operation(s) for time management.
+- [Bitrix24 Trade Catalog API](https://apis.io/apis/bitrix24/bitrix24-trade-catalog-api/) — The Trade Catalog API from Bitrix24 — 167 operation(s) for trade catalog.
+- [Bitrix24 Universal Lists API](https://apis.io/apis/bitrix24/bitrix24-universal-lists-api/) — The Universal Lists API from Bitrix24 — 19 operation(s) for universal lists.
+- [Bitrix24 User Consent API](https://apis.io/apis/bitrix24/bitrix24-user-consent-api/) — The User Consent API from Bitrix24 — 3 operation(s) for user consent.
+- [Bitrix24 Users API](https://apis.io/apis/bitrix24/bitrix24-users-api/) — The Users API from Bitrix24 — 8 operation(s) for users.
+- [Bitrix24 Vibe API](https://apis.io/apis/bitrix24/bitrix24-vibe-api/) — The Vibe API from Bitrix24 — 4 operation(s) for vibe.
+- [Bitrix24 Widgets API](https://apis.io/apis/bitrix24/bitrix24-widgets-api/) — The Widgets API from Bitrix24 — 12 operation(s) for widgets.
+- [Bitrix24 Ecommerce API](https://apis.io/apis/bitrix24/bitrix24-ecommerce-api/) — The Ecommerce API from Bitrix24 — 139 operation(s) for ecommerce.
+- [Bitrix24 Work Groups API](https://apis.io/apis/bitrix24/bitrix24-work-groups-api/) — The Work Groups API from Bitrix24 — 39 operation(s) for work groups.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-11
-- **Modified:** 2026-05-11
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### MCP servers (2)
 
-### Bitrix24 REST API
+Model Context Protocol servers that expose the API to agents.
 
-Tenant-scoped REST API for managing CRM entities, deals, leads, tasks, calendars, telephony, disk files, users, and marketplace apps. Each request targets the customer's portal URL of the form https://{portal}.bitrix24.com/rest/ and authenticates via an inbound webhook secret or an OAuth 2.0 access token.
+- [bitrix24](https://apis.io/servers/bitrix24/bitrix24/)
+- [bitrix24](https://apis.io/servers/bitrix24/bitrix24-2/)
 
-- **Human URL:** [https://apidocs.bitrix24.com/](https://apidocs.bitrix24.com/)
-- **Base URL:** `https://{installation}.bitrix24.com/rest/`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- CRM
-- Tasks
-- Telephony
-- Calendar
-- Disk
-- Webhooks
-- OAuth
+- [Bitrix24 Agentic Access](https://apis.io/agentic-access/bitrix24/bitrix24-agentic-access/)
 
-#### Properties
+#### Collections (36)
 
-- [Documentation](https://apidocs.bitrix24.com/)
-- [Authentication](https://apidocs.bitrix24.com/settings/how-to-call-rest-api/authorization.html)
-- [Webhooks](https://apidocs.bitrix24.com/local-integrations/local-webhooks.html)
-- [R E S T  A P I 3.0  Overview](https://apidocs.bitrix24.com/api-reference/rest-v3/index.html)
-- [Postman Collection](collections/bitrix24.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/bitrix24.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Postman and Open Collection request collections.
 
-## Common Properties
+- [Bitrix24 REST API](https://apis.io/collections/bitrix24/open-bitrix24/)
+- [Bitrix24 REST BIconnector API](https://apis.io/collections/bitrix24/open-bitrix24-biconnector-api/)
+- [Bitrix24 REST BIconnector Business Processes API](https://apis.io/collections/bitrix24/open-bitrix24-business-processes-api/)
+- [Bitrix24 REST BIconnector Calendar API](https://apis.io/collections/bitrix24/open-bitrix24-calendar-api/)
+- [Bitrix24 REST BIconnector Chatbots API](https://apis.io/collections/bitrix24/open-bitrix24-chatbots-api/)
+- [Bitrix24 REST BIconnector Chats API](https://apis.io/collections/bitrix24/open-bitrix24-chats-api/)
+- [Bitrix24 REST BIconnector Company Structure API](https://apis.io/collections/bitrix24/open-bitrix24-company-structure-api/)
+- [Bitrix24 REST BIconnector CoPilot / AI API](https://apis.io/collections/bitrix24/open-bitrix24-copilot-ai-api/)
+- [Bitrix24 REST BIconnector CRM API](https://apis.io/collections/bitrix24/open-bitrix24-crm-api/)
+- [Bitrix24 REST BIconnector Data Storage API](https://apis.io/collections/bitrix24/open-bitrix24-data-storage-api/)
+- [Bitrix24 REST BIconnector Deprecated Methods API](https://apis.io/collections/bitrix24/open-bitrix24-deprecated-methods-api/)
+- [Bitrix24 REST BIconnector Document Generator API](https://apis.io/collections/bitrix24/open-bitrix24-document-generator-api/)
+- [Bitrix24 REST BIconnector Drive API](https://apis.io/collections/bitrix24/open-bitrix24-drive-api/)
+- [Bitrix24 REST BIconnector E-Commerce API](https://apis.io/collections/bitrix24/open-bitrix24-e-commerce-api/)
+- [Bitrix24 REST BIconnector Events API](https://apis.io/collections/bitrix24/open-bitrix24-events-api/)
+- [Bitrix24 REST BIconnector General Methods API](https://apis.io/collections/bitrix24/open-bitrix24-general-methods-api/)
+- [Bitrix24 REST BIconnector Mail Services API](https://apis.io/collections/bitrix24/open-bitrix24-mail-services-api/)
+- [Bitrix24 REST BIconnector Message Providers API](https://apis.io/collections/bitrix24/open-bitrix24-message-providers-api/)
+- [Bitrix24 REST BIconnector News Feed API](https://apis.io/collections/bitrix24/open-bitrix24-news-feed-api/)
+- [Bitrix24 REST BIconnector Online Booking API](https://apis.io/collections/bitrix24/open-bitrix24-online-booking-api/)
+- [Bitrix24 REST BIconnector Open Lines API](https://apis.io/collections/bitrix24/open-bitrix24-open-lines-api/)
+- [Bitrix24 REST BIconnector Payment Systems API](https://apis.io/collections/bitrix24/open-bitrix24-payment-systems-api/)
+- [Bitrix24 REST BIconnector Polls API](https://apis.io/collections/bitrix24/open-bitrix24-polls-api/)
+- [Bitrix24 REST BIconnector REST v3 API](https://apis.io/collections/bitrix24/open-bitrix24-rest-v3-api/)
+- [Bitrix24 REST BIconnector Signature API](https://apis.io/collections/bitrix24/open-bitrix24-signature-api/)
+- …and 11 more published on APIs.io
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Bitrix24 Authentication](https://apis.io/security/bitrix24/bitrix24-authentication/)
+- [Bitrix24 Domain Security](https://apis.io/security/bitrix24/bitrix24-domain-security/)
+- [Bitrix24 Vulnerability Disclosure](https://apis.io/security/bitrix24/bitrix24-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Bitrix24 Scopes](https://apis.io/scopes/bitrix24/bitrix24-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.bitrix24.com)
-- [Developer  Portal](https://apidocs.bitrix24.com)
 - [Documentation](https://apidocs.bitrix24.com)
 - [Pricing](https://www.bitrix24.com/prices/)
-- [Sign Up](https://www.bitrix24.com/create.php)
-- [Training](https://training.bitrix24.com)
-- [GitHub Organization](https://github.com/bitrix24)
-- [LinkedIn](https://www.linkedin.com/company/bitrix24)
-- [L L Ms Txt](https://apidocs.bitrix24.com/llms.txt)
+- [Blog](https://www.bitrix24.com/about/blogs/)
+- [GitHub](https://github.com/bitrix24)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 40.3** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 47.8 |
+| Contract governance | 0.0 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 23.7 |
+
+**Agent readiness 49.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 27.5** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bitrix24/](https://apis.io/providers/bitrix24/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Bitrix24: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/bitrix24/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
