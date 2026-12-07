@@ -72,7 +72,7 @@ Bitrix24 is an all-in-one collaboration and business management suite that combi
 
 Everything profiled for Bitrix24 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bitrix24/](https://apis.io/providers/bitrix24/)** — or go straight to one of the APIs or properties below.
 
-### APIs (36)
+### APIs (39)
 
 - [Bitrix24 REST API](https://apis.io/apis/bitrix24/rest-api/) — Tenant-scoped REST API for managing CRM entities, deals, leads, tasks, calendars, telephony, disk files, users, and marketplace apps. Each request targets…
 - [Bitrix24 BIconnector API](https://apis.io/apis/bitrix24/bitrix24-biconnector-api/) — The BIconnector API from Bitrix24 — 19 operation(s) for biconnector.
@@ -108,8 +108,11 @@ Everything profiled for Bitrix24 is published on APIs.io rather than in this rep
 - [Bitrix24 Users API](https://apis.io/apis/bitrix24/bitrix24-users-api/) — The Users API from Bitrix24 — 8 operation(s) for users.
 - [Bitrix24 Vibe API](https://apis.io/apis/bitrix24/bitrix24-vibe-api/) — The Vibe API from Bitrix24 — 4 operation(s) for vibe.
 - [Bitrix24 Widgets API](https://apis.io/apis/bitrix24/bitrix24-widgets-api/) — The Widgets API from Bitrix24 — 12 operation(s) for widgets.
-- [Bitrix24 Ecommerce API](https://apis.io/apis/bitrix24/bitrix24-ecommerce-api/) — The Ecommerce API from Bitrix24 — 139 operation(s) for ecommerce.
-- [Bitrix24 Work Groups API](https://apis.io/apis/bitrix24/bitrix24-work-groups-api/) — The Work Groups API from Bitrix24 — 39 operation(s) for work groups.
+- [Bitrix24 General API](https://apis.io/apis/bitrix24/bitrix24-general-api/) — The General API from Bitrix24 — 1 operation(s) for general.
+- [Bitrix24 Mail API](https://apis.io/apis/bitrix24/bitrix24-mail-api/) — The Mail API from Bitrix24 — 24 operation(s) for mail.
+- [Bitrix24 Note API](https://apis.io/apis/bitrix24/bitrix24-note-api/) — The Note API from Bitrix24 — 25 operation(s) for note.
+- [Bitrix24 Ecommerce API](https://apis.io/apis/bitrix24/bitrix24-ecommerce-api/) — The Ecommerce API from Bitrix24, for ecommerce.
+- [Bitrix24 Work Groups API](https://apis.io/apis/bitrix24/bitrix24-work-groups-api/) — The Work Groups API from Bitrix24, for work groups.
 
 ### Published properties
 
@@ -127,6 +130,18 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Bitrix24 Agentic Access](https://apis.io/agentic-access/bitrix24/bitrix24-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [BitrixResponse](https://apis.io/schemas/bitrix24/bitrix24-bitrix-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bitrix24 Context](https://apis.io/jsonld/bitrix24/bitrix24-context/)
 
 #### Collections (36)
 
@@ -159,6 +174,43 @@ Postman and Open Collection request collections.
 - [Bitrix24 REST BIconnector Signature API](https://apis.io/collections/bitrix24/open-bitrix24-signature-api/)
 - …and 11 more published on APIs.io
 
+#### Overlays (35)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Bitrix24 Biconnector Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-biconnector-api-phrasing-overlay/)
+- [Bitrix24 Business Processes Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-business-processes-api-phrasing-overlay/)
+- [Bitrix24 Calendar Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-calendar-api-phrasing-overlay/)
+- [Bitrix24 Chatbots Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-chatbots-api-phrasing-overlay/)
+- [Bitrix24 Chats Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-chats-api-phrasing-overlay/)
+- [Bitrix24 Company Structure Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-company-structure-api-phrasing-overlay/)
+- [Bitrix24 Copilot Ai Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-copilot-ai-api-phrasing-overlay/)
+- [Bitrix24 Data Storage Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-data-storage-api-phrasing-overlay/)
+- [Bitrix24 Deprecated Methods Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-deprecated-methods-api-phrasing-overlay/)
+- [Bitrix24 Document Generator Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-document-generator-api-phrasing-overlay/)
+- [Bitrix24 Drive Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-drive-api-phrasing-overlay/)
+- [Bitrix24 Event Log Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-event-log-api-phrasing-overlay/)
+- [Bitrix24 Events Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-events-api-phrasing-overlay/)
+- [Bitrix24 General Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-general-api-phrasing-overlay/)
+- [Bitrix24 General Methods Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-general-methods-api-phrasing-overlay/)
+- [Bitrix24 Mail Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-mail-api-phrasing-overlay/)
+- [Bitrix24 Mail Services Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-mail-services-api-phrasing-overlay/)
+- [Bitrix24 Message Providers Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-message-providers-api-phrasing-overlay/)
+- [Bitrix24 News Feed Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-news-feed-api-phrasing-overlay/)
+- [Bitrix24 Note Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-note-api-phrasing-overlay/)
+- [Bitrix24 Online Booking Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-online-booking-api-phrasing-overlay/)
+- [Bitrix24 Open Lines Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-open-lines-api-phrasing-overlay/)
+- [Bitrix24 Payment Systems Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-payment-systems-api-phrasing-overlay/)
+- [Bitrix24 Polls Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-polls-api-phrasing-overlay/)
+- [Bitrix24 Rest V3 Api Phrasing Overlay](https://apis.io/overlays/bitrix24/bitrix24-rest-v3-api-phrasing-overlay/)
+- …and 10 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bitrix24 API Rules](https://apis.io/rules/bitrix24/bitrix24-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -179,9 +231,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.bitrix24.com)
 - [Documentation](https://apidocs.bitrix24.com)
+- [Getting started](https://apidocs.bitrix24.com/first-steps/index.html)
+- [API reference](https://apidocs.bitrix24.com/api-reference/index.html)
 - [Pricing](https://www.bitrix24.com/prices/)
 - [Blog](https://www.bitrix24.com/about/blogs/)
+- [Security](https://www.bitrix24.com/security/)
+- [Terms of service](https://www.bitrix24.com/terms/)
+- [Privacy policy](https://www.bitrix24.com/privacy/)
 - [GitHub](https://github.com/bitrix24)
+- [Status](https://status.bitrix24.com/)
 
 ## API Evangelist rating
 
