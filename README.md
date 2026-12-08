@@ -72,9 +72,8 @@ Bitrix24 is an all-in-one collaboration and business management suite that combi
 
 Everything profiled for Bitrix24 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bitrix24/](https://apis.io/providers/bitrix24/)** — or go straight to one of the APIs or properties below.
 
-### APIs (39)
+### APIs (52)
 
-- [Bitrix24 REST API](https://apis.io/apis/bitrix24/rest-api/) — Tenant-scoped REST API for managing CRM entities, deals, leads, tasks, calendars, telephony, disk files, users, and marketplace apps. Each request targets…
 - [Bitrix24 BIconnector API](https://apis.io/apis/bitrix24/bitrix24-biconnector-api/) — The BIconnector API from Bitrix24 — 19 operation(s) for biconnector.
 - [Bitrix24 Business Processes API](https://apis.io/apis/bitrix24/bitrix24-business-processes-api/) — The Business Processes API from Bitrix24 — 21 operation(s) for business processes.
 - [Bitrix24 Calendar API](https://apis.io/apis/bitrix24/bitrix24-calendar-api/) — The Calendar API from Bitrix24 — 21 operation(s) for calendar.
@@ -108,11 +107,25 @@ Everything profiled for Bitrix24 is published on APIs.io rather than in this rep
 - [Bitrix24 Users API](https://apis.io/apis/bitrix24/bitrix24-users-api/) — The Users API from Bitrix24 — 8 operation(s) for users.
 - [Bitrix24 Vibe API](https://apis.io/apis/bitrix24/bitrix24-vibe-api/) — The Vibe API from Bitrix24 — 4 operation(s) for vibe.
 - [Bitrix24 Widgets API](https://apis.io/apis/bitrix24/bitrix24-widgets-api/) — The Widgets API from Bitrix24 — 12 operation(s) for widgets.
-- [Bitrix24 General API](https://apis.io/apis/bitrix24/bitrix24-general-api/) — The General API from Bitrix24 — 1 operation(s) for general.
 - [Bitrix24 Mail API](https://apis.io/apis/bitrix24/bitrix24-mail-api/) — The Mail API from Bitrix24 — 24 operation(s) for mail.
 - [Bitrix24 Note API](https://apis.io/apis/bitrix24/bitrix24-note-api/) — The Note API from Bitrix24 — 25 operation(s) for note.
-- [Bitrix24 Ecommerce API](https://apis.io/apis/bitrix24/bitrix24-ecommerce-api/) — The Ecommerce API from Bitrix24, for ecommerce.
-- [Bitrix24 Work Groups API](https://apis.io/apis/bitrix24/bitrix24-work-groups-api/) — The Work Groups API from Bitrix24, for work groups.
+- [Bitrix24 Aiassistant API](https://apis.io/apis/bitrix24/bitrix24-aiassistant-api/) — aiassistant module methods
+- [Bitrix24 Batch API](https://apis.io/apis/bitrix24/bitrix24-batch-api/) — The Batch API from Bitrix24 — 1 operation(s) for batch.
+- [Bitrix24 Bizprocdesigner API](https://apis.io/apis/bitrix24/bitrix24-bizprocdesigner-api/) — bizprocdesigner module methods
+- [Bitrix24 Call API](https://apis.io/apis/bitrix24/bitrix24-call-api/) — call module methods
+- [Bitrix24 Catalog API](https://apis.io/apis/bitrix24/bitrix24-catalog-api/) — catalog module methods
+- [Bitrix24 Disk API](https://apis.io/apis/bitrix24/bitrix24-disk-api/) — disk module methods
+- [Bitrix24 Forum API](https://apis.io/apis/bitrix24/bitrix24-forum-api/) — forum module methods
+- [Bitrix24 Humanresources API](https://apis.io/apis/bitrix24/bitrix24-humanresources-api/) — humanresources module methods
+- [Bitrix24 Iblock API](https://apis.io/apis/bitrix24/bitrix24-iblock-api/) — iblock module methods
+- [Bitrix24 Landing API](https://apis.io/apis/bitrix24/bitrix24-landing-api/) — landing module methods
+- [Bitrix24 Main API](https://apis.io/apis/bitrix24/bitrix24-main-api/) — main module methods
+- [Bitrix24 Rest API](https://apis.io/apis/bitrix24/bitrix24-rest-api/) — rest module methods
+- [Bitrix24 Socialnetwork API](https://apis.io/apis/bitrix24/bitrix24-socialnetwork-api/) — socialnetwork module methods
+- [Bitrix24 Timeman API](https://apis.io/apis/bitrix24/bitrix24-timeman-api/) — timeman module methods
+- [Bitrix24 Vibecodeconnector API](https://apis.io/apis/bitrix24/bitrix24-vibecodeconnector-api/) — vibecodeconnector module methods
+- [Bitrix24 Ecommerce API](https://apis.io/apis/bitrix24/bitrix24-ecommerce-api/) — The Ecommerce API from Bitrix24 — 139 operation(s) for ecommerce.
+- [Bitrix24 Work Groups API](https://apis.io/apis/bitrix24/bitrix24-work-groups-api/) — The Work Groups API from Bitrix24 — 39 operation(s) for work groups.
 
 ### Published properties
 
@@ -131,11 +144,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bitrix24 Agentic Access](https://apis.io/agentic-access/bitrix24/bitrix24-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
+- [bitrix.bizprocdesigner.blocktypedto](https://apis.io/schemas/bitrix24/bitrix24-bitrix-bizprocdesigner-blocktypedto/)
+- [bitrix.bizprocdesigner.templatedto](https://apis.io/schemas/bitrix24/bitrix24-bitrix-bizprocdesigner-templatedto/)
+- [bitrix.catalog.productdto](https://apis.io/schemas/bitrix24/bitrix24-bitrix-catalog-productdto/)
+- [bitrix.crm.formdto](https://apis.io/schemas/bitrix24/bitrix24-bitrix-crm-formdto/)
+- [bitrix.main.eventlogdto](https://apis.io/schemas/bitrix24/bitrix24-bitrix-main-eventlogdto/)
 - [BitrixResponse](https://apis.io/schemas/bitrix24/bitrix24-bitrix-response/)
+- [bitrix.tasks.taskdto](https://apis.io/schemas/bitrix24/bitrix24-bitrix-tasks-taskdto/)
 
 #### JSON-LD (1)
 
@@ -243,18 +262,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 47.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Contract quality | 52.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 49.5** — agent-ready (gated down from agent-native)
+**Agent readiness 47.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -265,9 +284,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -279,6 +298,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | quarter (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.5** — Employment & Payroll
 
